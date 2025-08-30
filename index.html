@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario de Padres y Tutores</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <header class="encabezado">
+    <h1>Formulario de Registro de Padres y Tutores</h1>
+    <h2>Curso: Segundo de Secundaria</h2>
+    <p class="asesores">Asesores: Prof. Raúl Mamani M. - Prof. Humberto Yupanqui C.</p>
+  </header>
+  
+  <main>
+    <form id="formRegistro">
+      
+      <label for="estudiante">Seleccione Estudiante:</label>
+      <select name="estudiante" id="estudiante" required>
+        <option value="">-- Seleccione un estudiante --</option>
+        <option>BLANCO CAPIONA MATEO IVAR</option>
+        <option>CALATAYUD YUJRA BRENDA MAYTE</option>
+        <option>CHINO COYO GENESIS CECILIA</option>
+        <option>CORINA QUISPE JUAN FERNANDO</option>
+        <option>CUTIPA ESPEJO CRISTIAN ELVIS</option>
+        <option>ESCALANTE VACA MARIA DEL CIELO</option>
+        <option>ESPEJO ALANOCA KEYLA ALEIDIS</option>
+        <option>FLORES HUMEREZ JASIEL NOEMI</option>
+        <option>FLORES VARGAS MIGUEL ANGEL</option>
+        <option>GARCIA GARCIA GABRIEL KEVIN</option>
+        <option>GONZALES ROSAS RICARDO</option>
+        <option>GUARACHI LIMACHI FABRICIO DANIEL</option>
+        <option>GUARACHI MARTINEZ ZOEY SUMAYA</option>
+        <option>LUNA MERLO KEVIN PATRICIO</option>
+        <option>MAMANI HUANCA JHENNY YOSELIN</option>
+        <option>MAYTA MAMANI JUAN RODRIGO</option>
+        <option>POMA QUISPE JULIAN NEYMAR</option>
+        <option>PUSARI SARICORDIA ANA CELESTE</option>
+        <option>QUISPE ALVAREZ PAOLA REYNA</option>
+        <option>QUISPE GONZALES HANNA JANDY</option>
+        <option>QUISPE MAMANI NEYMAR DIDYEL</option>
+        <option>QUISPE PAUCARA DRAKE NOLAND</option>
+        <option>QUISPE QUISPE LEIDY FLORA</option>
+        <option>RAMIREZ VARGAS KEVIN</option>
+        <option>ROJAS MALLCU YUSARA GENESIS</option>
+        <option>TAPIA SEJAS AARON JUSTINIANO</option>
+        <option>TICONA LIMA ANGELA MASHIEL</option>
+        <option>YUJRA SIRPA DELIA</option>
+        <option>ZACARI PAUCARA LESLIE MAYLI</option>
+        <option>ZAMBRANA OMONTE JOSE ANTONIO</option>
+      </select>
+
+      <div class="campos">
+        <label for="madre">Apellidos y Nombres de la Madre de Familia:</label>
+        <input type="text" id="madre" name="madre" required>
+
+        <label for="padre">Apellidos y Nombres del Padre de Familia:</label>
+        <input type="text" id="padre" name="padre">
+
+        <label for="tutor">Apellidos y Nombres del Tutor o Tutora:</label>
+        <input type="text" id="tutor" name="tutor">
+      </div>
+
+      <!-- Botón y spinner -->
+      <div class="send-container">
+        <button type="submit" id="sendList">Guardar y Enviar</button>
+        <div id="loading" class="loading" style="display:none;">
+            <span class="spinner"></span>
+            <span class="loading-text">⏳ Procesando...</span>
+        </div>
+      </div>
+
+      <!-- Modal -->
+      <div id="modal" class="modal">
+        <div class="modal-contenido">
+          <p id="modal-mensaje"></p>
+          <button id="cerrar-modal">Cerrar</button>
+          <button id="descargarPDF" style="display:none;">Descargar PDF</button>
+        </div>
+      </div>
+
+    </form>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.25/jspdf.plugin.autotable.min.js"></script>
+  <script src="lista.js"></script>
+</body>
+</html>
